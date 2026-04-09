@@ -1,0 +1,15 @@
+<html>
+</head>
+
+<body>
+  <div class="todo-container">
+     <h1>todo list<h1>
+     <input type"text" id=Todo-input" p
+     <button id="add-todo">>add</button>
+     <ul id="todo-list"><ul>
+     </div>
+     <script src="script.js"></script>
+     </body>
+
+     </html>
+     
